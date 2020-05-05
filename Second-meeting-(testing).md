@@ -1,4 +1,4 @@
-First real testing! First of all thanks to Vasilis for going the extra mile and who was physically present during testing with Marijn. Which helped a lot, because we could actually see how he actually uses or applications and what he does.
+First real testing! First of all thanks to Vasilis for going the extra mile and who was physically present during testing with Marijn. Which helped a lot, because we could actually see how he actually uses our applications and what he does.
 
 As the first test began, it is quite different than usual. I was afraid that either he didn't understood what he had to do or the prototype would break or something. While I did prepare quite a simple testplan, before I knew it.. he was already testing! What can you expect he *is* a programmer after all. And it went pretty smoothly in my opinion, which is weird to be honest. I was so prepared for it to break or something, because that was kind of the purpose if you think about it. But nonetheless I was happy it worked and he understood it quite well.
 
