@@ -1,4 +1,4 @@
-# First Meeting
+## ⏰ TL;DR
 During the first meeting I chose to focus more on getting to know Martijn. Which mean I didn't prepare any prototypes, but more on the questions. Because I didn't really know what to prepare, I knew basically nothing other than what was told during the lecture and wanted to get to know him first before creating anything. 
 
 On the other hand there were a few fellow student who did. Which I'm forever grateful for (shout out to them), which has been a great resource/help for creating my prototype.
@@ -7,7 +7,7 @@ One of them was [Kevin](https://github.com/TheKevSter35/), who got to test his p
 
 [image source](https://github.com/TheKevSter35/web-design-1920/wiki/Test-round-1)
 
-## Notes (Dutch)
+## 🗒Notes (Dutch)
 Dit zijn de notities die ik had gemaakt (met aanpassing van medestudenten met behulp van google docs) en ook heb gedeeld in de [google docs](https://docs.google.com/document/d/15MOS3WIxl0Xo8pyawvu5E6AlyTI-eGWKrRK-KZS1y4s/edit?usp=sharing)
 Hoe Marijn zichzelf in 4 woorden heeft beschreven
 - bedreven
@@ -55,10 +55,10 @@ Maakt **geen** gebruik van andere hulpmiddelen.
 ### Drag & Drop
 Zoek andere mogelijkheden dan gebruik van trackpad.
 
-## Recap
+## 🎬Recap
 What I noticed during the test is while he can use his trackpad, it is significantly slower. One of the few issue were how small the clickable target or how labels weren't correctly used. This meant he had to be quite precise while clicking a target.
 
 Another thing I noticed was he mainly uses his left hand, but on the other hand he uses the right side of the keyboard. Which meant that he uses certain keys, which are easier to reach for him. For example instead of tabs he uses the spacebar to navigate etc. And with these things in mind I started with a simple [design](https://github.com/nlvo/web-design-1920/wiki/Design).
 
-# Next phase
-[design](https://github.com/nlvo/web-design-1920/wiki/Design)
+# Next phase 🚏
+Concept [design](https://github.com/nlvo/web-design-1920/wiki/Design)
