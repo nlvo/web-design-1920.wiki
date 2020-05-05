@@ -19,4 +19,4 @@ There were a few things which caught my eye, one of them was that I used arrow k
 Another thing was that although I in particularly didn't have an issue with, was making items bigger (I did make things a little bigger.. but not to the extend he noticed or said anything). So it would be easier for him to reach/use. However when testing he told us, he can read fine.
 
 ## Next phase 🚏
-[Second and last test](https://github.com/nlvo/web-design-1920/wiki/Second-test)
+[Second and last test](https://github.com/nlvo/web-design-1920/wiki/Last-meeting-and-test)
