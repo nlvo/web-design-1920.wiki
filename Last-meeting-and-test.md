@@ -31,3 +31,5 @@ To be honest, I'm kind of glad thinks broke. Which feels like I got to actually 
 I do believe after testing with Marijn, that it is really important to do so, but it's quite interesting to as a designer. It's not as scary when testing with other professionals from the industry, as you would have thought. Usually you go in defend mode (zonder dat je het doorhebt unaware), but with a real user you *actually* listen to them.  Because you want to make the user experience as good as possible, for an *actual* user.
 
 Overall pleased with the test and we'll see what the future holds.
+
+[Added a small last iteration](https://github.com/nlvo/web-design-1920/wiki/Last-iteration)
