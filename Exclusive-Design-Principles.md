@@ -48,3 +48,6 @@ Couple of things I was thinking about were:
 - flipping the song cards around and showing a progress bar at the back.
 - when selecting a card and then unselecting it, add sound of it dropping
 - using numbers to pick a card
+
+## Next phase 🚏
+[User scenario](https://github.com/nlvo/web-design-1920/wiki/User-scenario)
