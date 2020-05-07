@@ -1,7 +1,12 @@
 ## ⏰ TL;DR
 Just like last time before I was even ready, Marijn already started! This time however, things actually broke. There were more commands and accidental clicks. The commands were different than what he expected. Keys who were closely together, which where more prone to accidental clicks. Overall I'm pleased with how it went and have learned a lot!
 
-Based on the feedback from last week, I added a new feature which was to play music. Lo and behold things got messy.
+Based on the feedback from last week, I added a new feature which was to play music. Lo and behold did things get messy.
+
+### Prototype
+<img style="display:inline-block" width="48%" src="https://github.com/nlvo/web-design-1920/raw/master/assets/img/move-it-v1.gif" alt="move-it-v1">
+<img style="display:inline-block" width="48%" src="https://github.com/nlvo/web-design-1920/raw/master/assets/img/move-it-v2.gif" alt="move-it-v2">
+Version 1 and version 2
 
 ## ✅ New feature(s)
 - play music
