@@ -28,7 +28,7 @@ He could go on and on about that.
 ## 🎬 Conclusion
 To be honest, I'm kind of glad thinks broke. Which feels like I got to actually test the application (unlike last time), on the other hand it's unfortunate this was the last time I could get it tested. The thing I learned is, even if you prepared mentally for things to break, you never know what could happen.
 
-I do believe after testing with Marijn, that it is really important to do so, but it's quite interesting to as a designer. It's not as scary when testing with other professionals from the industry, as you would have thought. Usually you go in defend mode (zonder dat je het doorhebt unaware), but with a real user you *actually* listen to them.  Because you want to make the user experience as good as possible, for an *actual* user.
+I do believe after testing with Marijn, that it is really important to do so, but it's quite interesting to as a designer. It's not as scary when testing with other professionals from the industry, as you would have thought. Usually you go in defend mode without knowing it, but with a real user you *actually* listen to them.  Because you want to make the user experience as good as possible, for an *actual* user.
 
 Overall pleased with the test and we'll see what the future holds.
 
