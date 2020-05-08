@@ -19,7 +19,8 @@ There are a couple of things I've learned while testing and those would be:
 * Get the user to feel at ease (small talks)
 * Explain what he/she wil be doing
 * Give them some instructions from a testplan
-* Ask them to talk out loud, what they think or are thinking about (if possible and otherwise try something else)
+* Ask them to talk out loud, what they think or are thinking about (if possible and otherwise try something else, like asking question afterwards)
+* observe how they use the application, not just what they do on your application
 
 ### 👎 Don'ts
 * Give the user the prototype right away, but explain first.
