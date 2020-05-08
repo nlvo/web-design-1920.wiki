@@ -10,7 +10,7 @@ A couple of things I noticed were:
 - He takes a bit more time to navigate when using a trackpad, then he would with keys
 - Uses the keyboard in combination with a trackpad
 - Doesn't use tab to navigate but with _spacebar_
-- Uses the right side of the keyboard with his lefthand
+- Uses the right side of the keyboard with his left hand
 - Prone to misclicks if keys are to close to each other
 - Prefers H,J,K,L over arrow keys.
 - Uses Vi
@@ -29,9 +29,10 @@ As for our user he navigates and uses the web different, it was easy to ignore t
 
 Couple of things I noticed were:
 - Keys had different uses, for example using spacebar to navigate instead of the tab.
+- Does make use of the trackpad, but it is hard to click on small items
 
 ## 🛂 prioritize identity
-For it to be a personalized design is to customize it a bit to give it some personality.
+For it to be a personalized design is to customize it a bit to give it some personality. This principle is quite similar to _ignore conventions_, because in order to prioritize you may have to ignore some of the conventions.
 
 - Simple
 - Easy to use (navigate)
@@ -48,6 +49,8 @@ Couple of things I was thinking about were:
 - flipping the song cards around and showing a progress bar at the back.
 - when selecting a card and then unselecting it, add sound of it dropping
 - using numbers to pick a card
+
+If I had the chance to test one more time or could do it again, I would've definitely added more nonsense.
 
 ## Next phase 🚏
 [User scenario](https://github.com/nlvo/web-design-1920/wiki/User-scenario)
