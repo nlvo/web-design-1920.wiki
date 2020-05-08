@@ -7,7 +7,7 @@ To design an application which meets the need of specifically the user. In our c
 ### User
 Marijn has a condition called motor impairment, which means that his muscle are weakened and lacks of muscle control.
 
-## Solution
+### Solution
 To create an application which basically relies on only keys. In order for it to be easier for the user to use and get things done faster.
 
 [🚀 Live website 🚀](https://nlvo.github.io/web-design-1920/)
