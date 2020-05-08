@@ -1,9 +1,11 @@
 ## ⏰ TL;DR
-During the first meeting I chose to focus more on getting to know Martijn. Which mean I didn't prepare any prototypes, but more on the questions. Because I didn't really know what to prepare, I knew basically nothing other than what was told during the lecture and wanted to get to know him first before creating anything. 
+During the first meeting I chose to focus more on getting to know Martijn. Which meant I didn't prepare a prototype, but more on the questions. Because I didn't really know what to prepare, I knew basically nothing other than what was told during the lecture and wanted to get to know him first before creating anything. 
 
 On the other hand there were a few fellow student who did. Which I'm forever grateful for (shout out to them), which has been a great resource/help for creating my prototype.
 One of them was [Kevin](https://github.com/TheKevSter35/), who got to test his prototype.
 ![screenshot test](https://user-images.githubusercontent.com/43183768/78996820-b05bfd80-7b45-11ea-9b3f-8c60157d92b7.png)
+
+Even though I didn't prepare a prototype, it is something I do believe I should do next time. Even if it's something small like those who did prepare.
 
 [image source](https://github.com/TheKevSter35/web-design-1920/wiki/Test-round-1)
 
