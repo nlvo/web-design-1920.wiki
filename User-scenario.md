@@ -6,7 +6,7 @@ In addition he does use his trackpad combined with his keyboard, mainly enter, s
 
 As Marijn likes to listen to music he would like to be able to customize/adjust his playlist using mainly keys. And listen to the playlist as easy as possible.
 
-## Sources
+### Sources
 [usabilla](https://usabilla.com/blog/how-user-scenarios-help-to-improve-your-ux/)
 
 ## Next phase 🚏
